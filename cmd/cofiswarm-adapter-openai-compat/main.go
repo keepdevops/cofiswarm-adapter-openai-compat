@@ -1,6 +1,7 @@
 package main
 
 import (
+	"github.com/keepdevops/cofiswarm-adapter-openai-compat/internal/xdgpath"
 	"context"
 	"flag"
 	"log"
@@ -22,7 +23,7 @@ func main() {
 	cfgPath := flag.String("config", "", "adapter yaml")
 	flag.Parse()
 	if *cfgPath == "" {
-		*cfgPath = "/etc/cofiswarm/adapter-openai-compat/adapter-openai-compat.yaml"
+		*cfgPath = xdgpath.Config("adapter-openai-compat", "adapter-openai-compat.yaml")
 		if v := os.Getenv("COFISWARM_ADAPTER_CONFIG"); v != "" {
 			*cfgPath = v
 		}
