@@ -1,7 +1,6 @@
 package main
 
 import (
-	"github.com/keepdevops/cofiswarm-adapter-openai-compat/internal/xdgpath"
 	"context"
 	"flag"
 	"log"
@@ -13,6 +12,7 @@ import (
 
 	"github.com/keepdevops/cofiswarm-adapter-openai-compat/internal/bus"
 	"github.com/keepdevops/cofiswarm-adapter-openai-compat/internal/httpapi"
+	"github.com/keepdevops/cofiswarm-adapter-openai-compat/internal/xdgpath"
 	"github.com/keepdevops/cofiswarm-observer-sdk/pkg/buspresence"
 	"github.com/keepdevops/cofiswarm-observer-sdk/pkg/servicecomponent"
 )
